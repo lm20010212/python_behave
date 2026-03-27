@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"fb7ebb1c546e3dccc5fbebdb7cc1c62e","name":"登录功能测试","statistic":{"failed":1,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":2}},{"uid":"ed511a2520c573149ba70cba671be29e","name":"安卓应用打开功能测试","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}}]}

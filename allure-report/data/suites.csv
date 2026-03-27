@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Mon Mar 23 17:17:12 CST 2026","Mon Mar 23 17:17:12 CST 2026","8","","","","","","使用正确的账号密码登录",""
+"passed","Mon Mar 23 17:17:00 CST 2026","Mon Mar 23 17:17:12 CST 2026","12655","","","","","","启动目标应用并验证",""
+"failed","Mon Mar 23 17:17:12 CST 2026","Mon Mar 23 17:17:12 CST 2026","9","","","","","","使用错误的密码登录",""
